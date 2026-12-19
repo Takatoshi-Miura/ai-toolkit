@@ -35,7 +35,6 @@ Claude Code のルーチン実行が起動主体のスキル。
 | カテゴリ | スキル名 | 説明 |
 |---------|---------|------|
 | 通知 | `line-scheduled-recommender` | 実行時刻に応じて CONFIG.md のテーマを自動選択し、LINE グループに定期通知（お出かけ提案・読書推薦など複数テーマ対応） |
-| 情報収集 | `daily-notebooklm-research` | 未調査テーマリスト・Googleドキュメント・セッションログ・ai-toolkit既存リソースから調査テーマを決定し、NotebookLM用のURLリストと音声解説プロンプトを生成（working folder不要、スキルディレクトリ直下のCONFIG.md/history.mdで完結） |
 | 開発 | `sportsnote-ios-maintainer` | SportsNote iOSの開発・保守を無人実行（ナレッジ蓄積/issue作成/実装の3フロー） |
 | 開発 | `sportsnote-ios-full-cycle` | `sportsnote-ios-maintainer`の3フローを1回ずつ直列実行するオーケストレーター |
 | 開発 | `sportsnote-android-maintainer` | SportsNote Androidの開発・保守を無人実行（ナレッジ蓄積/issue作成/実装の3フロー） |
@@ -50,6 +49,7 @@ Claude Code のルーチン実行が起動主体のスキル。
 | カテゴリ | スキル名 | 説明 |
 |---------|---------|------|
 | 健康管理 | `health-advisor` | 「食事」シートの摂取カロリー・PFC・歩数・睡眠時間を毎朝補完する記録フローと、健康診断結果PDFとガイドを踏まえた週次レポートをアーティファクト「からだ週報」に公開するレポートフローの2本立て |
+| 情報収集 | `daily-notebooklm-research` | 毎朝、Claude Codeの新機能1件と通常テーマ（ルーチンの指定テーマ → Googleドキュメントのメモ）2件をWeb調査し、NotebookLM用のURLリスト・音声解説プロンプト・一言要約をアーティファクト「NotebookLM調査アーカイブ」に追記する。retrospectiveレポートの振り返り解説モードも持つ |
 
 > `CONFIG.md` はテンプレート（`<...>` を自分の値に置き換える）。zipの作成・アップロード・ルーチン登録の手順は各スキルの `SETUP.md` を参照。
 
